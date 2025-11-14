@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mis Logros - Portafolio</title>
+    <link href="CSS/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+      body {
+        background-color: #0d1117; /* Fondo oscuro profesional */
+        color: #e6edf3;
+        font-family: 'Poppins', sans-serif;
+      }
+
+      .navbar {
+        background-color: #161b22 !important;
+        border-bottom: 2px solid #58a6ff;
+      }
+
+      .navbar-brand {
+        color: #58a6ff !important;
+        font-weight: bold;
+        letter-spacing: 1px;
+      }
+
+      .nav-link {
+        color: #c9d1d9 !important;
+        transition: color 0.3s;
+      }
+
+      .nav-link:hover {
+        color: #58a6ff !important;
+      }
+
+      h1 {
+        color: #58a6ff;
+        font-weight: bold;
+        margin-top: 80px;
+      }
+
+      h4 {
+        color: #79c0ff;
+      }
+
+      p {
+        color: #c9d1d9;
+      }
+
+      .img-fluid {
+        border-radius: 15px;
+        box-shadow: 0 0 15px rgba(88,166,255,0.3);
+        margin-bottom: 15px;
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+
+      .img-fluid:hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 25px rgba(88,166,255,0.6);
+      }
+
+      .footer {
+        background-color: #161b22;
+        text-align: center;
+        color: #8b949e;
+        border-top: 1px solid #30363d;
+      }
+
+      .footer span {
+        color: #58a6ff;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="#">MI PORTAFOLIO</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+               <li class="nav-item"><a class="nav-link active" href="index.html">INICIO</a></li>
+            <li class="nav-item"><a class="nav-link" href="acercademi.html">ACERCA DE MÍ</a></li>
+            <li class="nav-item"><a class="nav-link active" href="logros.html">LOGROS</a></li>
+            <li class="nav-item"><a class="nav-link" href="metas.html">METAS</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">CONTACTO</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Contenido -->
+    <div class="container py-5">
+      <div class="text-center">
+        <h1>MIS LOGROS</h1>
+        <p class="mt-4">
+          A lo largo de mi formación en el Instituto Tecnológico de San Andrés, he tenido la oportunidad de desarrollar diversas habilidades y participar en proyectos que me han permitido crecer tanto académica como profesionalmente.
+          <br><br>
+          Uno de mis principales logros ha sido el desarrollo de un sistema de gestión escolar, el cual permitió organizar y administrar información de alumnos y docentes de manera eficiente. Este proyecto me ayudó a aplicar mis conocimientos en bases de datos, programación web y diseño de interfaces.
+          <br><br>
+          Además, he adquirido conocimientos en ciberseguridad básica, comprendiendo la importancia de proteger los datos y garantizar la integridad de la información en los entornos digitales.
+        </p>
+      </div>
+
+      <div class="row mt-5 g-4">
+        <div class="col-md-4 text-center">
+          <img src="img/1.jpg" class="img-fluid" alt="Sistema Escolar">
+          <h4>1. Sistema de gestión escolar</h4>
+          <p>Diseñé y programé un sistema para organizar información de alumnos y docentes con MySQL y PHP, fortaleciendo mis habilidades de desarrollo web.</p>
+        </div>
+
+        <div class="col-md-4 text-center">
+          <img src="img/2.jpg" class="img-fluid" alt="Proyectos colaborativos">
+          <h4>2. Proyectos colaborativos</h4>
+          <p>Trabajé en equipo en la creación de aplicaciones web, aprendiendo sobre control de versiones, trabajo colaborativo y comunicación técnica.</p>
+        </div>
+
+        <div class="col-md-4 text-center">
+          <img src="img/3.jpg" class="img-fluid" alt="Ciberseguridad">
+          <h4>3. Ciberseguridad</h4>
+          <p>Aprendí sobre autenticación, control de accesos y protección de datos, aplicando medidas para asegurar los sistemas informáticos.</p>
+        </div>
+      </div>
+
+      <div class="row mt-4 g-4 justify-content-center">
+        <div class="col-md-4 text-center">
+          <img src="img/4.jpg" class="img-fluid" alt="Entornos de desarrollo">
+          <h4>4. Entornos de desarrollo</h4>
+          <p>Configuré servidores locales con XAMPP y WAMP, comprendiendo la integración entre bases de datos y aplicaciones web.</p>
+        </div>
+
+        <div class="col-md-4 text-center">
+          <img src="img/5.jpg" class="img-fluid" alt="Reconocimiento académico">
+          <h4>5. Reconocimiento académico</h4>
+          <p>Fui reconocido por mi esfuerzo y compromiso académico, destacando por mi participación activa en proyectos tecnológicos.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer py-3 mt-5">
+      <div class="container">
+        <span>CARLOS JAEL PIO COMI © <script>document.write(new Date().getFullYear())</script></span>
+      </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
